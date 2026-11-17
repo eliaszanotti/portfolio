@@ -1,0 +1,32 @@
+import {
+    Award,
+    Briefcase,
+    Coffee,
+    Code,
+    Code2,
+    FolderOpen,
+    Github,
+    GraduationCap,
+    Instagram,
+    Linkedin,
+    type LucideIcon,
+    Mail,
+    Phone,
+    User,
+} from "lucide-react";
+
+export const iconMap: Record<string, LucideIcon> = {
+    Award,
+    Briefcase,
+    Coffee,
+    Code,
+    Code2,
+    FolderOpen,
+    Github,
+    GraduationCap,
+    Instagram,
+    Linkedin,
+    Mail,
+    Phone,
+    User,
+};
