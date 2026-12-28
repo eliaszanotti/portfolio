@@ -2,7 +2,6 @@ import type { About, Certification, Experience, Locale, NavLink, Project, SkillC
 
 export const navigation: Record<Locale, NavLink[]> = {
     en: [
-        { id: "instagram", title: "Instagram", href: "https://www.instagram.com/eliaszanottiweb", anchor: null, icon: "Instagram", buttonSize: 128, buttonVariant: "outline", positionTop: "65%", positionLeft: "30%", isContactDialog: false, isContactLink: true },
         { id: "linkedin", title: "Linkedin", href: "https://www.linkedin.com/in/elias-zanotti-42-school", anchor: null, icon: "Linkedin", buttonSize: 128, buttonVariant: "outline", positionTop: "90%", positionLeft: "40%", isContactDialog: false, isContactLink: true },
         { id: "github", title: "Github", href: "https://github.com/eliaszanotti", anchor: null, icon: "Github", buttonSize: 128, buttonVariant: "outline", positionTop: "80%", positionLeft: "80%", isContactDialog: false, isContactLink: true },
         { id: "about", title: "About", href: null, anchor: "about", icon: "Mail", buttonSize: 176, buttonVariant: "outline", positionTop: "60%", positionLeft: "60%", isContactDialog: false, isContactLink: false },
@@ -13,7 +12,6 @@ export const navigation: Record<Locale, NavLink[]> = {
         { id: "experience", title: "Experience", href: null, anchor: "experience", icon: "GraduationCap", buttonSize: 160, buttonVariant: "outline", positionTop: "40%", positionLeft: "80%", isContactDialog: false, isContactLink: false },
     ],
     fr: [
-        { id: "instagram", title: "Instagram", href: "https://www.instagram.com/eliaszanottiweb", anchor: null, icon: "Instagram", buttonSize: 128, buttonVariant: "outline", positionTop: "65%", positionLeft: "30%", isContactDialog: false, isContactLink: true },
         { id: "linkedin", title: "Linkedin", href: "https://www.linkedin.com/in/elias-zanotti-42-school", anchor: null, icon: "Linkedin", buttonSize: 128, buttonVariant: "outline", positionTop: "90%", positionLeft: "40%", isContactDialog: false, isContactLink: true },
         { id: "github", title: "Github", href: "https://github.com/eliaszanotti", anchor: null, icon: "Github", buttonSize: 128, buttonVariant: "outline", positionTop: "80%", positionLeft: "80%", isContactDialog: false, isContactLink: true },
         { id: "about", title: "À propos", href: null, anchor: "about", icon: "Mail", buttonSize: 176, buttonVariant: "outline", positionTop: "60%", positionLeft: "60%", isContactDialog: false, isContactLink: false },
@@ -28,12 +26,12 @@ export const navigation: Record<Locale, NavLink[]> = {
 export const projects: Record<Locale, Project[]> = {
     en: [
         { id: "portfolio", title: "Portfolio Website", description: "Minimal portfolio built with React & Next.js, powered by Payload CMS backend. Open source project.", tags: ["Next.js", "React", "Payload CMS"], github: "https://github.com/eliaszanotti/portfolio" },
-        { id: "access-cycle", title: "Access Cycle", description: "Complete showcase website built with Next.js and Payload CMS. Features multiple pages, responsive design, integrated map, and a classified ads system for second-hand bikes.", tags: ["Next.js", "Tailwind CSS", "Payload CMS"], demo: "https://access-cycle.fr/" },
+        { id: "by-fixe", title: "Fixé", description: "Online store for Fixé, an independent clothing brand, with online payments.", tags: ["TanStack Start", "Drizzle", "Stripe"], demo: "https://byfixe.com/" },
         { id: "atlas", title: "Atlas Ambassadeurs", description: "Platform featuring form validation with Zod, advanced filters and search using nuqs, optimized SSR cache management, and a clean UI built with React and shadcn/ui.", tags: ["Next.js", "Payload CMS", "Scaleway Cloud"], demo: "https://www.atlas-ambassadeurs.fr/" },
     ],
     fr: [
         { id: "portfolio", title: "Mon Portfolio", description: "Portfolio minimaliste construit avec React & Next.js, propulsé par un backend Payload CMS. Projet open source.", tags: ["Next.js", "React", "Payload CMS"], github: "https://github.com/eliaszanotti/portfolio" },
-        { id: "access-cycle", title: "Access Cycle", description: "Site vitrine complet construit avec Next.js et Payload CMS. Comprend plusieurs pages, design responsive, carte intégrée, et un système de petites annonces pour vélos d'occasion.", tags: ["Next.js", "Tailwind CSS", "Payload CMS"], demo: "https://access-cycle.fr/" },
+        { id: "by-fixe", title: "Fixé", description: "Boutique en ligne de Fixé, une marque indépendante de vêtements, avec paiement en ligne.", tags: ["TanStack Start", "Drizzle", "Stripe"], demo: "https://byfixe.com/" },
         { id: "atlas", title: "Atlas Ambassadeurs", description: "Plateforme avec validation de formulaire Zod, filtres avancés et recherche avec nuqs, gestion optimisée du cache SSR, et une UI propre construite avec React et shadcn/ui.", tags: ["Next.js", "Payload CMS", "AWS"], demo: "https://www.atlas-ambassadeurs.fr/" },
     ],
 };
@@ -81,6 +79,6 @@ export const about: Record<Locale, About[]> = {
 };
 
 export const contacts: Record<Locale, NavLink[]> = {
-    en: [navigation.en[0]!, navigation.en[1]!, navigation.en[2]!],
-    fr: [navigation.fr[0]!, navigation.fr[1]!, navigation.fr[2]!],
+    en: [navigation.en[0]!, navigation.en[1]!],
+    fr: [navigation.fr[0]!, navigation.fr[1]!],
 };
