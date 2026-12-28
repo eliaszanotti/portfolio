@@ -25,12 +25,12 @@ export const navigation: Record<Locale, NavLink[]> = {
 
 export const projects: Record<Locale, Project[]> = {
     en: [
-        { id: "portfolio", title: "Portfolio Website", description: "Bilingual personal portfolio showcasing my profile, projects, experience, and skills. Built with React and TanStack Start, styled with Tailwind CSS and shadcn/ui, and deployed on Cloudflare Workers. Open source project.", tags: ["React", "TanStack Start", "Tailwind CSS", "shadcn/ui", "Cloudflare Workers"], github: "https://github.com/eliaszanotti/portfolio" },
+        { id: "portfolio", title: "Portfolio Website", description: "Portfolio built with TanStack Start and Cloudflare Workers.", tags: ["TanStack Start", "Cloudflare Workers"], github: "https://github.com/eliaszanotti/portfolio" },
         { id: "by-fixe", title: "Fixé", description: "Online store for Fixé, an independent clothing brand, with online payments.", tags: ["TanStack Start", "Drizzle", "Stripe"], demo: "https://byfixe.com/" },
         { id: "atlas", title: "Atlas Ambassadeurs", description: "Platform featuring form validation with Zod, advanced filters and search using nuqs, optimized SSR cache management, and a clean UI built with React and shadcn/ui.", tags: ["Next.js", "React", "Scaleway Cloud"], demo: "https://www.atlas-ambassadeurs.fr/" },
     ],
     fr: [
-        { id: "portfolio", title: "Mon Portfolio", description: "Portfolio personnel bilingue présentant mon profil, mes projets, mon expérience et mes compétences. Développé avec React et TanStack Start, stylé avec Tailwind CSS et shadcn/ui, puis déployé sur Cloudflare Workers. Projet open source.", tags: ["React", "TanStack Start", "Tailwind CSS", "shadcn/ui", "Cloudflare Workers"], github: "https://github.com/eliaszanotti/portfolio" },
+        { id: "portfolio", title: "Mon Portfolio", description: "Portfolio créé avec TanStack Start et déployé sur Cloudflare Workers.", tags: ["TanStack Start", "Cloudflare Workers"], github: "https://github.com/eliaszanotti/portfolio" },
         { id: "by-fixe", title: "Fixé", description: "Boutique en ligne de Fixé, une marque indépendante de vêtements, avec paiement en ligne.", tags: ["TanStack Start", "Drizzle", "Stripe"], demo: "https://byfixe.com/" },
         { id: "atlas", title: "Atlas Ambassadeurs", description: "Plateforme avec validation de formulaire Zod, filtres avancés et recherche avec nuqs, gestion optimisée du cache SSR, et une UI propre construite avec React et shadcn/ui.", tags: ["Next.js", "React", "AWS / Scaleway Cloud"], demo: "https://www.atlas-ambassadeurs.fr/" },
     ],
