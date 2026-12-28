@@ -10,7 +10,7 @@ export function ContactContent({ locale }: ContactContentProps) {
     const contactData = getContact(locale);
 
     return (
-        <div className="grid grid-cols-3 gap-8 w-full">
+        <div className="grid grid-cols-1 gap-8 w-full md:grid-cols-2">
             {contactData.map((contact) => (
                 <ContactCard key={contact.id} contact={contact} />
             ))}
