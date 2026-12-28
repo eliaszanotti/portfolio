@@ -3,13 +3,17 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "packageManager": "bun@1.4.5",
+  "engines": {
+    "node": ">=22.24.0"
+  },
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "vite build",
-    "start": "vite preview --host 0.0.0.0",
-    "preview": "vite preview --host 0.0.0.0",
-    "deploy": "pnpm build && wrangler deploy",
-    "cf-typegen": "wrangler types"
+    "dev": "node ./node_modules/vite/bin/vite.js --host 0.0.0.0",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "start": "node ./node_modules/wrangler/bin/wrangler.js dev --config dist/server/wrangler.json --ip 0.0.0.0",
+    "preview": "node ./node_modules/wrangler/bin/wrangler.js dev --config dist/server/wrangler.json --ip 0.0.0.0",
+    "deploy": "bun run build && node ./node_modules/wrangler/bin/wrangler.js deploy",
+    "cf-typegen": "node ./node_modules/wrangler/bin/wrangler.js types"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
