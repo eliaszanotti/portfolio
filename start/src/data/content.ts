@@ -38,12 +38,12 @@ export const projects: Record<Locale, Project[]> = {
 
 export const skills: Record<Locale, SkillCategory[]> = {
     en: [
-        { id: "web", title: "Web", skills: { docs: [{ id: "prisma", name: "Prisma", level: "3" }, { id: "drizzle", name: "Drizzle", level: "3" }, { id: "postgres", name: "PostgreSQL", level: "2" }, { id: "next", name: "Next.js", level: "3" }, { id: "tanstack", name: "TanStack Start", level: "2" }, { id: "react", name: "React.js", level: "3" }] } },
+        { id: "web", title: "Web", skills: { docs: [{ id: "prisma", name: "Prisma", level: "3" }, { id: "drizzle", name: "Drizzle", level: "3" }, { id: "postgres", name: "PostgreSQL", level: "2" }, { id: "next", name: "Next.js", level: "3" }, { id: "tanstack", name: "TanStack Start", level: "2" }] } },
         { id: "devops", title: "DevOps", skills: { docs: [{ id: "docker", name: "Docker", level: "2" }, { id: "aws", name: "AWS", level: "2" }, { id: "scaleway", name: "Scaleway Cloud", level: "2" }, { id: "terraform", name: "Terraform", level: "2" }, { id: "ansible", name: "Ansible", level: "2" }, { id: "dokploy", name: "Dokploy", level: "2" }] } },
         { id: "tools", title: "Tools", skills: { docs: [{ id: "git", name: "Git", level: "2" }, { id: "claude-code", name: "Claude Code", level: "2" }, { id: "codex", name: "Codex", level: "2" }, { id: "orca", name: "Orca", level: "2" }] } },
     ],
     fr: [
-        { id: "web", title: "Web", skills: { docs: [{ id: "prisma", name: "Prisma", level: "3" }, { id: "drizzle", name: "Drizzle", level: "3" }, { id: "postgres", name: "PostgreSQL", level: "2" }, { id: "next", name: "Next.js", level: "3" }, { id: "tanstack", name: "TanStack Start", level: "2" }, { id: "react", name: "React.js", level: "3" }] } },
+        { id: "web", title: "Web", skills: { docs: [{ id: "prisma", name: "Prisma", level: "3" }, { id: "drizzle", name: "Drizzle", level: "3" }, { id: "postgres", name: "PostgreSQL", level: "2" }, { id: "next", name: "Next.js", level: "3" }, { id: "tanstack", name: "TanStack Start", level: "2" }] } },
         { id: "devops", title: "DevOps", skills: { docs: [{ id: "docker", name: "Docker", level: "2" }, { id: "aws", name: "AWS", level: "2" }, { id: "scaleway", name: "Scaleway Cloud", level: "2" }, { id: "terraform", name: "Terraform", level: "2" }, { id: "ansible", name: "Ansible", level: "2" }, { id: "dokploy", name: "Dokploy", level: "2" }] } },
         { id: "tools", title: "Tools", skills: { docs: [{ id: "git", name: "Git", level: "2" }, { id: "claude-code", name: "Claude Code", level: "2" }, { id: "codex", name: "Codex", level: "2" }, { id: "orca", name: "Orca", level: "2" }] } },
     ],
